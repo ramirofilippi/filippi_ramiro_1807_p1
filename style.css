@@ -1,0 +1,59 @@
+* {margin: 0; padding: 0;
+}
+
+main {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+main div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 500px;
+    background-color: moccasin;
+    color: #0C447C;
+    border-radius: 3%;
+    margin: 10px;
+    padding: 10px;
+}
+
+.img{
+    width: 420px;
+}
+
+.parrafo_autor{
+    align-self: flex-start;
+}
+
+.etiqueta {
+  align-self: flex-start;
+  background: #E6F1FB;
+  color: #0C447C;
+  font-size: 12px;
+  padding: 3px 10px;
+}
+
+.boton {
+  font-size: 15px;
+  font-weight: 500;
+  color: #185FA5;
+  background: #E6F1FB;
+  border: none;
+  padding: 7px 14px;
+}
+
+@media (max-width: 600px){
+    .img { width: 170px; }
+    .boton { align-self: stretch; justify-content: center; }
+
+    main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex-wrap: wrap;
+    }
+}
